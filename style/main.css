@@ -1,0 +1,363 @@
+@import url('./reset.css');
+body{
+    background-color: rgba(241, 249, 250, 1);
+}
+header {
+  background: rgba(171, 211, 212, 1);
+  color: black;
+  text-align: center;
+  padding: 0;
+}
+header h1 {
+  font-size: 32px;
+  padding-top: 20px; 
+  font-family: 'Playfair Display', serif;
+}
+header p {
+  display: block;
+  width: 100%;
+  font-weight: 300;
+  font-family:  'Cormorant Garamond', serif;
+  padding: 10px 0;
+  margin: 0;
+  font-size: 28px;
+}
+/**/
+nav 
+{
+  display: block;
+  width: 100%;
+  font-family:  'Cormorant Garamond', serif;
+  padding: 20px 0;
+  margin: 0;
+  font-size: 28px;
+  background-color: #7EAEB2;
+  text-align: center;
+}
+nav a{
+     color: black;
+}
+/**/
+.section-title-wrapper {
+  margin-top: 100px; 
+}
+.section-title {
+  width: 100%;
+  text-align: center;
+  background-color: #d4e6e7;
+  font-size: 28px;
+  font-family:  'Cormorant Garamond', serif;
+  line-height: 1; 
+}
+/**/
+.section {
+  width: 90%;
+  height: 500px;
+  margin: 40px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url('/images/sea.jpg') no-repeat center/cover;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  padding: 30px 40px;
+  box-sizing: border-box;
+}
+.image-container {
+  width: 300px; 
+  height: 100%;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.image-container img {
+  height: 100%;
+  width: auto; 
+  object-fit: none; 
+  object-position: center; 
+  display: block;
+}
+.text-container {
+  flex: 1;
+  margin-left: 180px;
+  max-width: 700px;
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 22px;
+  border-radius: 12px;
+  font-size: 26px;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  line-height: 1.6;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+    /**/
+.site-footer {
+  background-color: #7EAEB2;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  letter-spacing: 0.5px;
+}
+/**/
+.contact-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #e0f5f5;
+  border: 1px solid #d2eaea;
+  border-radius: 10px;
+  font-family: 'Cormorant Garamond', serif;
+  color: #333;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.05);
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+.contact-container h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #2a2a2a;
+}
+.contact-container p {
+  font-size: 18px; 
+  margin-bottom: 20px;
+  color: #444;
+}
+.contact-form label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  font-size: 16px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: 'Playfair Display', serif;
+  background-color: #fff;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #999;
+  outline: none;
+}
+
+.contact-form button {
+  align-self:center;
+  padding: 10px 18px;
+  font-size: 22px;
+  background-color: #1f3b3b;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #2e5555;
+}
+/**/
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.image-wrapper {
+  aspect-ratio: 4 / 5;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.image-wrapper img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.card p,
+.catalog-item p {
+  margin: 15px 0 10px;
+  font-size: 20px;
+  font-style: italic;
+}
+
+.catalog-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.notes-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 16px;
+  color: #444;
+}
+
+.notes-list li {
+  margin: 3px 0;
+}
+
+@media (max-width: 768px) {
+  .catalog {
+    gap: 16px;
+    padding: 20px;
+  }
+
+  .card p {
+    font-size: 18px;
+  }
+
+  .notes-list {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .catalog {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .card p {
+    font-size: 16px;
+  }
+
+  .notes-list {
+    font-size: 14px;
+  }
+}
+@media (max-width: 480px) {
+  .catalog {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .card img {
+    height: 200px;
+  }
+
+  .card p,
+  .catalog-item p {
+    font-size: 16px;
+  }
+
+  .notes-list {
+    font-size: 14px;
+  }
+
+  .catalog-item .image-wrapper {
+    height: 160px;
+  }
+
+  .catalog-item img {
+    max-height: 140px;
+  }
+}
+/**/
+.contact-container {
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .contact-container {
+    padding: 15px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    font-size: 16px;
+  }
+
+  .contact-form button {
+    width: 100%;
+  }
+}
+/**/
+@media (max-width: 768px) {
+  .section {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+  }
+
+  .image-container {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+
+  .image-container img {
+    width: 80%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .text-container {
+    margin-left: 0;
+    font-size: 20px;
+    padding: 16px;
+    text-align: justify;
+    max-width: 100%;
+  }
+
+  .section-title {
+    font-size: 24px;
+  }
+
+  header h1 {
+    font-size: 24px;
+  }
+
+  header p,
+  nav,
+  nav a {
+    font-size: 20px;
+  }
+
+  .site-footer {
+    font-size: 18px;
+  }
+}
